@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible product, data or audio defect.
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system and audio route
+      placeholder: Safari 26, iOS, Bluetooth headphones
+    validations:
+      required: true
+  - type: dropdown
+    id: safety
+    attributes:
+      label: Could this affect safety, blinding or data integrity?
+      options: ["Yes", "No", "Unsure"]
+    validations:
+      required: true

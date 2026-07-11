@@ -1,0 +1,26 @@
+name: Product feature
+description: Propose a scoped, testable product outcome.
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Intended outcome
+      description: What should become possible, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable conditions for completion.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Evidence and safety implications
+      description: State claim, privacy, protocol and accessibility considerations.
+    validations:
+      required: true
